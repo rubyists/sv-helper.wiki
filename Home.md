@@ -1,6 +1,15 @@
 # sv-helper
 
-sv-helper includes a few tools which assist in managing a runit system. This document describes the usage of sv-helper on a [void linux](http://voidlinux.eu) system.
+sv-helper includes a few tools which assist in managing a runit system. This document describes the usage of sv-helper on a [void linux](http://voidlinux.eu) system. You may clone the repository and use `sv-helper.sh make_links` to enable the functionality on other operating systems with runit installed.
+
+#### Requirements
+
+- bash
+- runit
+
+#### Installation
+
+`xbps-install sv-helper`
 
 #### Commands
 
