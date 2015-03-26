@@ -49,8 +49,8 @@ The log directory (by default) will be /var/log/my\_service/.
 A file named `conf` can be placed in any log service directory and will control
 the behavior of rsvlog. It may contain either/both of the following variable definitions.
 
-- USERGROUP=user:group - set this to the user and group who will own the log files (and log directory). Default is rsvlog:adm.
-- SV\_LOGDIR=my\_service/svlog - set this to the (relative) directory where you want log files stored. Default is /var/log/&lt;service\_name&gt;
+- `USERGROUP=user:group` - set this to the user and group who will own the log files (and log directory). Default is `rsvlog:adm`.
+- `SV_LOGDIR=my\_service/svlog` - set this to the (relative) directory where you want log files stored. Default is `/var/log/&lt;service_name&gt;`
 
 #### Command Examples
 
